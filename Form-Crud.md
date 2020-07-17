@@ -13,8 +13,7 @@
 ![Screenshot (628)](https://user-images.githubusercontent.com/62319796/87791608-c1b35500-c86c-11ea-9383-cd26bee83054.png)
 
 5.Tampilan Hasil Tambah Data
-![Screenshot (630)](https://user-images.githubusercontent.com/62319796/87791692-e7405e80-
-c86c-11ea-87b7-50618d69e8b5.png)
+![Screenshot (630)](https://user-images.githubusercontent.com/62319796/87794505-ec071180-c870-11ea-965a-68d8aea29c37.png)
 
 6.Tampilan Saat Mau Mengedit Data
 ![Screenshot (631)](https://user-images.githubusercontent.com/62319796/87791789-0fc85880-c86d-11ea-91b1-8b54f307ccf2.png)
